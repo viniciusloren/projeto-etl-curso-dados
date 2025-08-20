@@ -1,0 +1,11 @@
+2025-08-19 01:50:16 [INFO] ETL - Iniciando scheduler...
+2025-08-19 01:50:16 [INFO] ETL - ▶Execução imediata habilitada (ETL_RUN_ON_START=1)
+2025-08-19 01:50:16 [INFO] ETL - Iniciando pipeline ETL...
+2025-08-19 01:50:16 [INFO] ETL - [EXTRACT] Iniciando extração da API IBGE/SIDRA
+2025-08-19 01:50:17 [INFO] ETL - [EXTRACT] Concluída
+2025-08-19 01:50:17 [INFO] ETL - [TRANSFORM] Iniciando transformação e limpeza
+2025-08-19 01:50:17 [INFO] ETL - [TRANSFORM] Concluída
+2025-08-19 01:50:17 [INFO] ETL - [LOAD] Iniciando carga no SQLite
+2025-08-19 01:50:17 [INFO] ETL - [LOAD] Concluída
+2025-08-19 01:50:17 [INFO] ETL - Pipeline finalizada com sucesso em 0.9s
+2025-08-19 01:50:17 [INFO] ETL - Pipeline agendada diariamente às 09:00
